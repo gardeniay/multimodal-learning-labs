@@ -1,5 +1,7 @@
 # 多模态机器学习实验
 
+[实验一报告（含 50 条纠正记录）](reports/experiment1.pdf)　·　[实验二报告（含运行截图）](reports/experiment2.pdf)
+
 两项实验共用一个 Python 环境，所有命令均在仓库根目录执行。模型下载后可离线推理，无需 API 密钥。
 
 | 实验 | 任务 | 结果 |
@@ -22,7 +24,7 @@ python main.py --help
 
 在 Linux 或 macOS 下用 `python3.12 -m venv .venv` 创建环境并执行 `source .venv/bin/activate`。若 PowerShell 不允许执行激活脚本，可直接用 `.\.venv\Scripts\python.exe` 替换命令开头的 `python`。
 
-本次运行使用 NVIDIA 显卡。安装 CUDA 12.8 版 PyTorch 时，先在虚拟环境中执行下面第一行，再安装其余依赖。各实验命令默认自动选择设备，可加 `--device cpu` 或 `--device cuda` 指定。
+本次运行使用 NVIDIA 显卡。新建环境时，若用 CUDA 12.8 版 PyTorch，可将上面的依赖安装命令换成下面两行。程序自动选择设备，也可在各功能命令后加 `--device cpu` 或 `--device cuda`。
 
 ```powershell
 python -m pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
@@ -89,7 +91,7 @@ PyMuPDF 按页提取文本，英文片段最长 850 个字符，中文占比较�
 ```powershell
 python main.py search_paper "Transformer 的核心架构是什么？" -k 2 --html Experiment2/demo/transformer.html
 python main.py search_paper "怎样利用孪生网络生成可以做语义匹配的句向量？" --files-only -k 3
-python main.py search_image "长颈鹿" -k 3 --html Experiment2/demo/giraffe.html
+python main.py search_image "一只叼着紫色飞盘的白狗" -k 3 --html Experiment2/demo/frisbee.html
 python main.py search_image "雪地里滑雪的人" -k 3 --json
 ```
 
