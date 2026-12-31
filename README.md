@@ -116,7 +116,7 @@ python main.py organize_papers Experiment2/demo/inbox --topics "CV,NLP,RL" --db 
 python main.py organize_papers Experiment2/demo/inbox --topics "CV,NLP,RL" --db .library/demo.sqlite3 --html Experiment2/demo/archive.html
 ```
 
-分类时把主题与标题、摘要做向量匹配。常用缩写会展开成主题描述，也可以直接写中文或英文主题。每篇选择一个最相近的主题。默认在原目录下建立子文件夹，`--dest` 可改归档位置，`--copy` 保留源文件。目标位置有同名文件时自动加序号，已经位于主题目录的论文不会重复移动。演示目录非空时，可用 `make_demo.py --out 新目录` 另建副本。
+分类时把主题与标题、摘要做向量匹配。常用缩写会展开成主题描述，也可以直接写中文或英文主题。每篇选择一个最相近的主题。默认在原目录下建立子文件夹，`--dest` 可改归档位置，`--copy` 保留源文件。目标位置有同名文件时自动加序号，已经位于主题目录的论文不会重复移动，若本次使用的是空数据库，仍会为这些论文建立索引。演示目录非空时，可用 `make_demo.py --out 新目录` 另建副本。
 
 ### 4. 复核结果
 

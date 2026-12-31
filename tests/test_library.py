@@ -171,3 +171,38 @@ def test_reject_invalid_topic(name):
 
 def test_chinese_comma_and_duplicate_topics():
     assert parse_topics(" CV，NLP,cv, 自然语言处理 ") == ["CV", "NLP", "自然语言处理"]
+
+
+def test_existing_topic_folder_is_indexed_on_first_use(lib, tmp_path):
+    path = make_pdf(tmp_path / "CV" / "existing.pdf")
+    before = path.read_bytes()
+    preview = organize(lib, params(tmp_path, dry_run=True))
+    assert preview["items"][0]["status"] == "unchanged"
+    assert not current(lib.conn, path)
+    result = organize(lib, params(path))
+    assert result["items"][0]["status"] == "unchanged"
+    assert result["items"][0]["title"] == "computer vision"
+    assert current(lib.conn, path) and path.read_bytes() == before
+    assert search(lib, "paper", "vision", 1)["items"][0]["path"] == str(path)
+
+
+def test_existing_copy_is_searchable_in_new_index(lib, tmp_path):
+    p = make_pdf(tmp_path / "source.pdf", ["Language"])
+    target = tmp_path / "archive" / "NLP" / p.name
+    target.parent.mkdir(parents=True)
+    target.write_bytes(p.read_bytes())
+    result = organize(lib, params(p, dest=tmp_path / "archive", copy=True))
+    assert result["items"][0]["status"] == "unchanged"
+    assert current(lib.conn, target)
+    assert p.read_bytes() == target.read_bytes()
+
+
+def test_unchanged_archive_is_not_reencoded(lib, tmp_path, monkeypatch):
+    p = make_pdf(tmp_path / "CV" / "archived.pdf")
+    lib.index(tmp_path, "paper")
+
+    def fail(*_args):
+        pytest.fail("An unchanged file should not be embedded twice")
+
+    monkeypatch.setattr(lib, "save_paper", fail)
+    assert organize(lib, params(tmp_path))["items"][0]["path"] == str(p)

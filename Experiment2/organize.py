@@ -3,6 +3,7 @@
 import filecmp
 import shutil
 
+from . import store
 from .documents import read_paper
 from .library import scan
 from .topics import classify, parse_topics
@@ -64,10 +65,20 @@ def organize(library, args):
     errors, items, pending = [], [], []
     for source in files:
         if source.parent in grouped:
-            entry = library.conn.execute(
-                "SELECT title FROM files WHERE path=?", (str(source),)
-            ).fetchone()
-            title = entry["title"] if entry else source.stem
+            if store.current(library.conn, source):
+                entry = library.conn.execute(
+                    "SELECT title FROM files WHERE path=?", (str(source),)
+                ).fetchone()
+                title = entry["title"]
+            else:
+                try:
+                    paper = read_paper(source)
+                except (OSError, ValueError, RuntimeError) as exc:
+                    errors.append({"path": str(source), "reason": str(exc)})
+                    continue
+                title = paper.title
+                if not args.dry_run:
+                    library.save_paper(source, paper)
             items.append(
                 {
                     "source": str(source),
@@ -89,6 +100,8 @@ def organize(library, args):
             try:
                 dest, exists = available_path(root / topic, source, reserved, args.copy)
                 if exists:
+                    if not args.dry_run and not store.current(library.conn, dest):
+                        library.save_paper(dest, paper)
                     status = "unchanged"
                 elif args.dry_run:
                     status = "planned"
