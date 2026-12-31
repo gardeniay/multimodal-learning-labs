@@ -22,3 +22,6 @@ Thumbs.db
 *.part
 *.npz
 *.safetensors
+
+# 报告的本地编辑稿
+/reports/*.docx
