@@ -1,0 +1,55 @@
+﻿rank,selected,filename,annotation_cls,predicted_cls,original_rank,original_score,best_score,gap
+1,1,n01818515_8964.JPEG,"harvestman, daddy longlegs, Phalangium opilio",macaw,97,-0.1140306,0.1435837,0.2576143
+2,1,n02112137_18078.JPEG,"black and gold garden spider, Argiope aurantia","chow, chow chow",97,-0.0823162,0.1749132,0.2572294
+3,1,n01796340_20055.JPEG,"container ship, containership, container vessel",ptarmigan,92,-0.0943165,0.1613781,0.2556946
+4,1,n07584110_3022.JPEG,"black and gold garden spider, Argiope aurantia",consomme,97,-0.0775652,0.1745137,0.2520789
+5,1,n02328150_15419.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","Angora, Angora rabbit",97,-0.0757631,0.1722102,0.2479733
+6,1,n04201297_5915.JPEG,"amphibian, amphibious vehicle",shoji,91,-0.0355604,0.2120863,0.2476467
+7,1,n02490219_6536.JPEG,"ground beetle, carabid beetle",marmoset,96,-0.0633917,0.1832610,0.2466527
+8,1,n01773157_1520.JPEG,"container ship, containership, container vessel","black and gold garden spider, Argiope aurantia",97,-0.0633049,0.1707287,0.2340336
+9,1,n02105641_12123.JPEG,"European fire salamander, Salamandra salamandra","Old English sheepdog, bobtail",95,-0.0793519,0.1471546,0.2265065
+10,1,n04201297_759.JPEG,warthog,shoji,77,-0.0312899,0.1885335,0.2198234
+11,1,n07880968_6174.JPEG,"black and gold garden spider, Argiope aurantia",burrito,96,-0.0664219,0.1529265,0.2193485
+12,1,n04505470_1694.JPEG,"black and gold garden spider, Argiope aurantia",typewriter keyboard,93,-0.0513070,0.1676768,0.2189838
+13,1,n07754684_33567.JPEG,"European fire salamander, Salamandra salamandra","jackfruit, jak, jack",89,-0.0459096,0.1723125,0.2182221
+14,1,n01753488_7741.JPEG,"Ibizan hound, Ibizan Podenco","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",94,-0.0448310,0.1633925,0.2082236
+15,1,n04398044_6461.JPEG,"black widow, Latrodectus mactans",teapot,93,-0.0740926,0.1283995,0.2024921
+16,1,n01753488_6703.JPEG,"Newfoundland, Newfoundland dog","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",94,-0.0287804,0.1698900,0.1986704
+17,1,n02397096_923.JPEG,"container ship, containership, container vessel",warthog,88,-0.0498099,0.1485434,0.1983534
+18,1,n03763968_12741.JPEG,"black and gold garden spider, Argiope aurantia",military uniform,97,-0.1040511,0.0867357,0.1907868
+19,1,n03218198_598.JPEG,"container ship, containership, container vessel","dogsled, dog sled, dog sleigh",79,-0.0203866,0.1685680,0.1889546
+20,1,n01498041_7801.JPEG,"Ibizan hound, Ibizan Podenco",stingray,89,-0.0337342,0.1542355,0.1879697
+21,1,n02486261_7715.JPEG,"parachute, chute","patas, hussar monkey, Erythrocebus patas",82,-0.0133468,0.1682397,0.1815865
+22,1,n04493381_7677.JPEG,"black and gold garden spider, Argiope aurantia","tub, vat",96,-0.0858777,0.0951533,0.1810310
+23,1,n02111277_6971.JPEG,"organ, pipe organ","Newfoundland, Newfoundland dog",70,-0.0284016,0.1524777,0.1808793
+24,1,n07754684_18594.JPEG,"container ship, containership, container vessel","jackfruit, jak, jack",74,-0.0178411,0.1607492,0.1785903
+25,1,n01843383_6585.JPEG,ptarmigan,toucan,64,-0.0148584,0.1596252,0.1744835
+26,1,n03930630_19004.JPEG,"Old English sheepdog, bobtail","pickup, pickup truck",81,-0.0429515,0.1287353,0.1716868
+27,1,n03633091_5578.JPEG,"Angora, Angora rabbit",ladle,42,-0.0326701,0.1382784,0.1709484
+28,1,n01774384_3946.JPEG,"scale, weighing machine","black widow, Latrodectus mactans",41,-0.0052066,0.1650058,0.1702123
+29,1,n07584110_7415.JPEG,"container ship, containership, container vessel",consomme,86,-0.0408566,0.1275289,0.1683855
+30,1,n03854065_64701.JPEG,wok,"organ, pipe organ",47,0.0054844,0.1718536,0.1663691
+31,1,n02965783_3501.JPEG,"black widow, Latrodectus mactans",car mirror,59,-0.0034969,0.1614010,0.1648979
+32,1,n02167151_11226.JPEG,barn,"ground beetle, carabid beetle",52,-0.0040038,0.1606236,0.1646274
+33,1,n04344873_14045.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus","studio couch, day bed",74,-0.0557544,0.1030721,0.1588265
+34,1,n03444034_8415.JPEG,"Ibizan hound, Ibizan Podenco",go-kart,78,-0.0310160,0.1250500,0.1560660
+35,1,n04371774_5827.JPEG,"English springer, English springer spaniel",swing,78,-0.0242312,0.1316018,0.1558330
+36,1,n04596742_11751.JPEG,"harvestman, daddy longlegs, Phalangium opilio",wok,84,-0.0281444,0.1275413,0.1556857
+37,1,n03095699_26813.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","container ship, containership, container vessel",67,0.0023571,0.1541176,0.1517605
+38,1,n04141076_42138.JPEG,Blenheim spaniel,"sax, saxophone",74,-0.0212271,0.1287355,0.1499626
+39,1,n04141076_42764.JPEG,ptarmigan,"sax, saxophone",47,0.0013325,0.1495131,0.1481806
+40,1,n04372370_15845.JPEG,"ground beetle, carabid beetle","switch, electric switch, electrical switch",96,-0.0470009,0.0979306,0.1449315
+41,1,n03208938_5977.JPEG,castle,"disk brake, disc brake",29,0.0232837,0.1674933,0.1442096
+42,1,n04200800_13215.JPEG,"black and gold garden spider, Argiope aurantia","shoe shop, shoe-shop, shoe store",89,-0.0384454,0.1051294,0.1435748
+43,1,n02951358_11450.JPEG,marmoset,canoe,43,-0.0015962,0.1419406,0.1435368
+44,1,n02106030_7554.JPEG,stingray,collie,70,-0.0084206,0.1264911,0.1349117
+45,1,n02497673_3518.JPEG,Blenheim spaniel,"Madagascar cat, ring-tailed lemur, Lemur catta",59,0.0018216,0.1245808,0.1227592
+46,1,n07753275_1559.JPEG,swing,"pineapple, ananas",29,0.0051780,0.1215213,0.1163433
+47,1,n03325584_10680.JPEG,ptarmigan,"feather boa, boa",35,0.0068923,0.1208110,0.1139187
+48,1,n04548362_37677.JPEG,bolete,"wallet, billfold, notecase, pocketbook",21,-0.0007120,0.1031529,0.1038649
+49,1,n03444034_5021.JPEG,stingray,go-kart,12,0.0155929,0.1076395,0.0920466
+50,1,n03759954_18744.JPEG,"English springer, English springer spaniel","microphone, mike",88,-0.0181017,0.0677252,0.0858269
+51,0,n04548362_69884.JPEG,"wallet, billfold, notecase, pocketbook",toucan,11,0.0335799,0.0581463,0.0245664
+52,0,n04344873_13901.JPEG,"studio couch, day bed",go-kart,8,0.0292464,0.0502875,0.0210411
+53,0,n02091244_117.JPEG,"Ibizan hound, Ibizan Podenco",collie,2,0.0917167,0.1072208,0.0155042
+54,0,n03325584_2038.JPEG,"feather boa, boa",collie,2,0.1372475,0.1396072,0.0023597

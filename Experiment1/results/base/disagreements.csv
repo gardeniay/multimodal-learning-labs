@@ -1,0 +1,56 @@
+﻿rank,selected,filename,annotation_cls,predicted_cls,original_rank,original_score,best_score,gap
+1,1,n07754684_33567.JPEG,"European fire salamander, Salamandra salamandra","jackfruit, jak, jack",97,-0.1089232,0.1714544,0.2803776
+2,1,n02112137_18078.JPEG,"black and gold garden spider, Argiope aurantia","chow, chow chow",96,-0.0925016,0.1717040,0.2642056
+3,1,n02105641_12123.JPEG,"European fire salamander, Salamandra salamandra","Old English sheepdog, bobtail",97,-0.0940375,0.1560221,0.2500595
+4,1,n01498041_7801.JPEG,"Ibizan hound, Ibizan Podenco",stingray,96,-0.0765751,0.1571940,0.2337691
+5,1,n01796340_20055.JPEG,"container ship, containership, container vessel",ptarmigan,91,-0.0546281,0.1703711,0.2249993
+6,1,n01753488_7741.JPEG,"Ibizan hound, Ibizan Podenco","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",96,-0.0649734,0.1595671,0.2245405
+7,1,n07880968_6174.JPEG,"black and gold garden spider, Argiope aurantia",burrito,93,-0.0754973,0.1487085,0.2242059
+8,1,n02490219_6536.JPEG,"ground beetle, carabid beetle",marmoset,95,-0.0522909,0.1663479,0.2186388
+9,1,n01843383_6585.JPEG,ptarmigan,toucan,92,-0.0584486,0.1596463,0.2180949
+10,1,n03930630_19004.JPEG,"Old English sheepdog, bobtail","pickup, pickup truck",91,-0.0849716,0.1245921,0.2095637
+11,1,n01773157_1520.JPEG,"container ship, containership, container vessel","black and gold garden spider, Argiope aurantia",90,-0.0414274,0.1647097,0.2061370
+12,1,n07584110_3022.JPEG,"black and gold garden spider, Argiope aurantia",consomme,88,-0.0371170,0.1638793,0.2009963
+13,1,n04201297_759.JPEG,warthog,shoji,84,-0.0057991,0.1926457,0.1984447
+14,1,n02328150_15419.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","Angora, Angora rabbit",91,-0.0251687,0.1692201,0.1943888
+15,1,n04201297_5915.JPEG,"amphibian, amphibious vehicle",shoji,79,0.0004553,0.1897887,0.1893335
+16,1,n01818515_8964.JPEG,"harvestman, daddy longlegs, Phalangium opilio",macaw,94,-0.0586189,0.1265110,0.1851299
+17,1,n03444034_8415.JPEG,"Ibizan hound, Ibizan Podenco",go-kart,95,-0.0700968,0.1099743,0.1800711
+18,1,n03763968_12741.JPEG,"black and gold garden spider, Argiope aurantia",military uniform,96,-0.0630284,0.1108883,0.1739166
+19,1,n04398044_6461.JPEG,"black widow, Latrodectus mactans",teapot,85,-0.0404886,0.1329010,0.1733896
+20,1,n04505470_1694.JPEG,"black and gold garden spider, Argiope aurantia",typewriter keyboard,93,-0.0139543,0.1582637,0.1722180
+21,1,n03854065_64701.JPEG,wok,"organ, pipe organ",68,-0.0101758,0.1570339,0.1672097
+22,1,n03633091_5578.JPEG,"Angora, Angora rabbit",ladle,54,-0.0144462,0.1521449,0.1665911
+23,1,n02497673_3518.JPEG,Blenheim spaniel,"Madagascar cat, ring-tailed lemur, Lemur catta",86,-0.0273770,0.1383960,0.1657730
+24,1,n03218198_598.JPEG,"container ship, containership, container vessel","dogsled, dog sled, dog sleigh",71,-0.0113404,0.1529109,0.1642513
+25,1,n07754684_18594.JPEG,"container ship, containership, container vessel","jackfruit, jak, jack",70,-0.0038508,0.1593186,0.1631693
+26,1,n04548362_37677.JPEG,bolete,"wallet, billfold, notecase, pocketbook",85,-0.0382641,0.1203280,0.1585921
+27,1,n02965783_3501.JPEG,"black widow, Latrodectus mactans",car mirror,77,-0.0002952,0.1571272,0.1574224
+28,1,n01753488_6703.JPEG,"Newfoundland, Newfoundland dog","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",89,-0.0023024,0.1547850,0.1570874
+29,1,n02397096_923.JPEG,"container ship, containership, container vessel",warthog,97,-0.0506946,0.1050040,0.1556986
+30,1,n04200800_13215.JPEG,"black and gold garden spider, Argiope aurantia","shoe shop, shoe-shop, shoe store",94,-0.0404514,0.1103935,0.1508449
+31,1,n04141076_42138.JPEG,Blenheim spaniel,"sax, saxophone",85,-0.0158973,0.1340330,0.1499303
+32,1,n02167151_11226.JPEG,barn,"ground beetle, carabid beetle",65,0.0103675,0.1584917,0.1481243
+33,1,n04141076_42764.JPEG,ptarmigan,"sax, saxophone",86,-0.0179514,0.1298888,0.1478402
+34,1,n02106030_7554.JPEG,stingray,collie,92,-0.0211534,0.1265465,0.1476999
+35,1,n04493381_7677.JPEG,"black and gold garden spider, Argiope aurantia","tub, vat",93,-0.0358789,0.1102609,0.1461398
+36,1,n02111277_6971.JPEG,"organ, pipe organ","Newfoundland, Newfoundland dog",40,0.0102553,0.1559010,0.1456456
+37,1,n07584110_7415.JPEG,"container ship, containership, container vessel",consomme,84,-0.0219116,0.1235818,0.1454933
+38,1,n03095699_26813.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","container ship, containership, container vessel",65,-0.0126612,0.1318598,0.1445211
+39,1,n02951358_11450.JPEG,marmoset,canoe,76,-0.0054646,0.1369631,0.1424277
+40,1,n04596742_11751.JPEG,"harvestman, daddy longlegs, Phalangium opilio",wok,94,-0.0219743,0.1204265,0.1424008
+41,1,n04371774_5827.JPEG,"English springer, English springer spaniel",swing,81,-0.0206783,0.1201855,0.1408639
+42,1,n01774384_3946.JPEG,"scale, weighing machine","black widow, Latrodectus mactans",11,0.0352198,0.1708798,0.1356601
+43,1,n04344873_14045.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus","studio couch, day bed",96,-0.0653995,0.0692531,0.1346526
+44,1,n03208938_5977.JPEG,castle,"disk brake, disc brake",37,0.0221928,0.1550034,0.1328106
+45,1,n03325584_10680.JPEG,ptarmigan,"feather boa, boa",67,0.0015224,0.1322205,0.1306981
+46,1,n02486261_7715.JPEG,"parachute, chute","patas, hussar monkey, Erythrocebus patas",47,0.0227950,0.1534729,0.1306779
+47,1,n07753275_1559.JPEG,swing,"pineapple, ananas",54,0.0045794,0.1291790,0.1245996
+48,1,n03759954_18744.JPEG,"English springer, English springer spaniel","microphone, mike",92,-0.0328555,0.0693815,0.1022370
+49,1,n04372370_15845.JPEG,"ground beetle, carabid beetle",vending machine,74,0.0028770,0.1019951,0.0991181
+50,1,n03444034_5021.JPEG,stingray,go-kart,18,0.0259625,0.1136463,0.0876838
+51,0,n02704792_13298.JPEG,"amphibian, amphibious vehicle","dock, dockage, docking facility",3,0.0730733,0.0906839,0.0176106
+52,0,n03325584_2038.JPEG,"feather boa, boa",collie,2,0.1307765,0.1475017,0.0167252
+53,0,n02091244_117.JPEG,"Ibizan hound, Ibizan Podenco",collie,2,0.0987794,0.1147359,0.0159566
+54,0,n02091244_2271.JPEG,"Ibizan hound, Ibizan Podenco",Chihuahua,2,0.0988417,0.1129257,0.0140840
+55,0,n03376595_497.JPEG,folding chair,crate,3,0.0655874,0.0787067,0.0131192

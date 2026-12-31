@@ -1,0 +1,24 @@
+# 本地运行环境
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.env
+.DS_Store
+Thumbs.db
+
+# 原始材料和本机缓存
+/Experiment1/Experiment1_Image/
+/Experiment1/experiment_1_infos.json
+/Experiment1/README.md
+/Experiment2/data/
+/Experiment2/demo/
+/models/
+/.library/
+*.sqlite*
+*.part
+*.npz
+*.safetensors

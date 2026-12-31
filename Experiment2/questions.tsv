@@ -1,0 +1,20 @@
+1706.03762	Transformer 的核心架构是什么？
+1512.03385	残差连接如何帮助训练更深的神经网络？
+1506.02640	如何把目标检测看成一次回归，直接预测边界框和类别？
+2010.11929	怎么把图片切成小块后用 Transformer 做图像分类？
+1703.06870	Mask R-CNN 如何在目标检测之外预测实例掩码？
+1810.04805	哪篇论文通过掩码语言模型学习双向文本表示？
+1908.10084	怎样利用孪生网络生成可以做语义匹配的句向量？
+2005.11401	检索增强生成如何让语言模型利用外部知识？
+2103.00020	如何利用自然语言监督从图文对中学习可迁移的视觉特征？
+2301.12597	BLIP-2 如何连接冻结的图像编码器与大语言模型？
+2006.11239	去噪扩散概率模型如何从噪声中逐步生成图像？
+2112.10752	如何在潜空间中进行高分辨率图像合成？
+1312.5602	怎样直接从游戏画面学习玩 Atari 游戏？
+1707.06347	PPO 如何通过裁剪目标函数限制策略更新？
+2406.09246	OpenVLA 如何将视觉和语言指令转化为机器人动作？
+1706.03762	Which sequence transduction architecture relies solely on attention without recurrence or convolution?
+1512.03385	How can residual learning make very deep neural networks easier to optimize?
+2304.02643	Which model supports promptable segmentation of arbitrary objects in an image?
+1406.2661	Which framework trains a generator and a discriminator in a minimax game?
+1801.01290	How does a maximum entropy actor-critic algorithm learn a stochastic policy off-policy?
